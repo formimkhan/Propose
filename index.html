@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mim 💙</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: 'Segoe UI', sans-serif;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#0f172a,#1e3a8a,#38bdf8);
+  overflow:hidden;
+}
+
+/* Floating hearts */
+body::before,
+body::after{
+  content:"💙 💫 💙 💫 💙";
+  position:absolute;
+  width:100%;
+  text-align:center;
+  font-size:28px;
+  opacity:0.18;
+  animation: float 10s linear infinite;
+}
+
+body::after{
+  top:70%;
+  animation-delay:5s;
+}
+
+@keyframes float{
+  from{transform:translateY(50px);}
+  to{transform:translateY(-120vh);}
+}
+
+.slider{
+  width:90%;
+  max-width:650px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:28px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.25);
+  padding:45px 35px;
+  text-align:center;
+  position:relative;
+  color:#fff;
+}
+
+.slide{
+  display:none;
+  animation:fade 0.6s ease;
+}
+
+.slide.active{
+  display:block;
+}
+
+h2{
+  font-size:30px;
+  line-height:1.5;
+  margin-bottom:28px;
+}
+
+p{
+  font-size:18px;
+  margin-top:15px;
+}
+
+button{
+  border:none;
+  padding:14px 28px;
+  margin:10px;
+  border-radius:40px;
+  background:linear-gradient(135deg,#38bdf8,#2563eb);
+  color:#fff;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+button:hover{
+  transform:translateY(-3px) scale(1.05);
+  background:linear-gradient(135deg,#60a5fa,#1d4ed8);
+}
+
+.final-message{
+  margin-top:20px;
+  font-size:24px;
+  font-weight:bold;
+  color:#dbeafe;
+}
+
+@keyframes fade{
+  from{
+    opacity:0;
+    transform:translateY(25px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:600px){
+  h2{
+    font-size:24px;
+  }
+
+  .slider{
+    padding:35px 20px;
+  }
+
+  button{
+    width:100%;
+    margin:8px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="slider">
+
+<!-- Slide 1 -->
+<div class="slide active">
+<h2>Hey Mim... I want to tell you something 💙</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide">
+<h2>Tumi amar life e ekta light hoye ascho, amake onek heal korso tumi.... amra jokhon first game khela start korsi eksathe tokhon thekei tumi amk heal kore geso</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide">
+<h2>tmr sathe jokhon ami instay add hoi tokhono ami bhebe rakhchilam j karo proti feelings anbo na kintu amar life e tumi jei wild entry niso😒,,, ami to seshh... bhabsilam sakt launda hobo kintu Ice cream er moto amake golai felso tumi😒</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<!-- Slide 4 -->
+<div class="slide">
+<h2>And tomare jokhon ami starlight gift disi tokhon tmr emotions dekhe ami onek shock khaisi...tmi bolteso tmre emne keu special feel koray ni.. tmr omne emotions express kora ta ami kokhono bhulbo na Mim,,, tumi onek soft</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<!-- Slide 5 -->
+<div class="slide">
+<h2>tomar jonno amar choto choto efforts gulao tumi onek boro kore dekho and eta amake onek lucky feel koray...tumi amar kache God gifted soul😌</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<!-- Slide 6 -->
+<div class="slide">
+<h2>tomar sathe jokhon ami call e kotha boli tokhon janina kno bhitor theke onek relief lage,, mone hoy jeno shob depression distruction okhanei sesh, better feel kori onek(tips: amr mon kharap hole call diba)</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<!-- Slide 6 -->
+<div class="slide">
+<h2>tomar sathe jokhon ami video call e kotha boli tokhon tumi nijei kheyal korso ami tmr dike takai kotha bolte parina,,, not because amar shy feel hoy...just because tmrre dekhle amar heartbeat bere jay and calm thakte parina(horny feel hoy🙂)</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<!-- Slide 6 -->
+<div class="slide">
+<h2>tumi amake onek happiness diccho..ekta dark world theke amake tene niye ashteso... tumi onek perfect</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<div class="slide">
+<h2>ami jani tmr amr eksathe future onek complicated,,, onek kichu par kora lagbe,, onek hard times par korte hobe and ja jene shunei aschi tmr kache...ami tmk amar kore rakhar jonne ja ja kora lage ami korbo</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<div class="slide">
+<h2>tumi akhon amar life er ekta part hoye geso... tmk chara amar kichui bhallage na... 24/7 tmr kotha e ghure mathay....tmk niye chinta kori... tmr amar future er kotha chinta kori... tumi na thakle mone hoy amar life er important ekta part missing.. i don't wanna lose you.. i'm scared of losing you</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<div class="slide">
+<h2>Tumi onek joss.. tumi janona tumi amake chokhe kotota shundor.. tmr personality onek bhallage... tmk onek bhallage... bolar to onek kichui ache ..bolte gele just next next e kore jete hobe tmr🤭</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<div class="slide">
+<h2>Ami jani ami tmr jonne perfect na... amr cheyeo onek onek beshi perfect manush tmr kache eshe Reject kheye gese... but ami tmr jonne perfect hote raji achi</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<div class="slide">
+<h2>So Blue, <br> tmr jonne amar ekta Question </h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<!-- Proposal -->
+<div class="slide">
+<h2> Will you be my girlfriend? 💖</h2>
+<button onclick="showFinal()">Yes 🥰</button>
+<button onclick="showFinal()">Yes Of Course(No Escape) 😜</button>
+
+<div id="final" class="final-message"></div>
+
+<button id="benefitsBtn" style="display:none;" onclick="startBenefits()">
+See boyfriend benefits 😎
+</button>
+</div>
+
+<!-- Benefits -->
+<div class="slide">
+<h2>Benefit #1: Unlimited hugs 🤗</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<div class="slide">
+<h2>Benefit #2: Personal comedian 🎭</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<div class="slide">
+<h2>Benefit #3: Loyal Boyfriend 😏</h2>
+<p>Cheating is for loosers👎</p>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<div class="slide">
+<h2>Benefit #4: Unlimited Gaming 😎</h2>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<div class="slide">
+<h2>Benefit #5: Official bodyguard 🛡️</h2>
+<p>No one messes with you 😎</p>
+<button onclick="nextSlide()">Next →</button>
+</div>
+<div class="slide">
+<h2>Benefit #6: Personal Assistant🫣</h2>
+<p>Your personal assisting manager</p>
+<button onclick="nextSlide()">Next →</button>
+</div>
+
+<div class="slide">
+<h2>Final Benefit: Unlimited care, love & attention 💙</h2>
+<p>Deal sealed? 😌</p>
+</div>
+
+</div>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll(".slide");
+
+function nextSlide(){
+  slides[current].classList.remove("active");
+  current++;
+  if(current >= slides.length) current = slides.length - 1;
+  slides[current].classList.add("active");
+}
+
+function showFinal(){
+  document.getElementById("final").innerHTML =
+  "Yaaay! 🎉 You're officially mine now 💙";
+  
+  document.getElementById("benefitsBtn").style.display = "inline-block";
+}
+
+function startBenefits(){
+  slides[current].classList.remove("active");
+  current = 7;
+  slides[current].classList.add("active");
+}
+</script>
+
+</body>
+</html>
